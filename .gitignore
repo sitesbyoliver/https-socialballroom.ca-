@@ -1,0 +1,30 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Backups and scratch files left by tooling
+*.bak
+*.tmpbak
+*.livebak
+*.orig
+*.rej
+data/_*.csv
+
+# Python (only used by the optional image tooling, never by the site)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Nothing here needs npm, but just in case someone adds tooling later
+node_modules/
+.cache/
+dist/

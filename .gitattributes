@@ -1,0 +1,16 @@
+# Normalise line endings in the repo, check out native on each machine.
+* text=auto
+
+*.html  text eol=lf
+*.css   text eol=lf
+*.js    text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+
+# Binary — never touch these
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.ico   binary
+*.xlsx  binary
